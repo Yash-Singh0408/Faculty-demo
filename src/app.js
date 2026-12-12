@@ -7,7 +7,7 @@ const app = express();
 const notebook = createNotebook();
 app.use(express.json());
 app.use(session({
-  secret: "classroom-example-only",
+  secret: process.env.SESSION_SECRET || 'default-secret-for-dev-only',
   resave: false,
   saveUninitialized: false
 }));
