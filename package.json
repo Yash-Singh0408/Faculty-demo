@@ -1,0 +1,8 @@
+{
+  "name": "faculty-notes-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local-only class notes API for demonstrating GitChat.",
+  "scripts": { "start": "node src/server.js", "test": "node --test" },
+  "dependencies": { "express": "4.21.2", "express-session": "1.18.1" }
+}
